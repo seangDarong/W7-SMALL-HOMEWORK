@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:week7_small_homework/ui/screens/library/view_model/library_view_model.dart';
 import 'package:week7_small_homework/ui/screens/library/widgets/library_content.dart';
-
 import '../../../data/repositories/songs/song_repository.dart';
 import '../../../model/songs/song.dart';
 import '../../states/player_state.dart';
